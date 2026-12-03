@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Geom", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+.navbar {
+  position:relative;
+  background-color: #333;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  z-index: 1000;
+  transition: background-color 0.4s ease;
+}
+.sticky {
+  position: sticky;
+  top: 0;
+  left: 0;
+  background: #f4b400;
+}
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+.nav-links ul {
+  list-style: none;
+  display: flex;
+}
+.nav-links li {
+  margin-left: 20px;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+.nav-links a:hover {
+  color: #f4b400;
+}
+.menu-btn {
+  font-size: 24px;
+  cursor: pointer;
+  display: none;
+}
+.content {
+  padding: 20px;
+  min-height: 100vh;
+}
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+  .nav-links {
+    display: none;
+    width: 100%;
+    background-color: #444;
+    position: absolute;
+    top: 56px;
+    left: 0;
+  }
+  .nav-links ul {
+    flex-direction: column;
+  }
+  .nav-links li {
+    border-bottom: 1px solid #555;
+    margin: 0;
+  }
+  .nav-links a {
+    display: block;
+    padding: 12px;
+  }
+}
